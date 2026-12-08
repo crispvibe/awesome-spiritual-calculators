@@ -78,6 +78,7 @@ Collections dedicated to specific spiritual topics.
 - [Astro.com](https://astro.com/) - The gold standard for free birth charts. Detailed reports and professional-quality charts.
 - [Cafe Astrology](https://cafeastrology.com/) - Free birth charts with extensive interpretations.
 - [Co-Star](https://costarastrology.com/) - Modern astrology app with daily horoscopes and AI-powered insights.
+- [The Anxious Mystic](https://theanxiousmystic.com/) - Free transparent astrology calculators with Whole Sign and Placidus houses, exact astronomical degrees and plain-English chart reads; no login.
 
 ### Compatibility & Synastry
 - [Taro's Tarot Synastry Chart](https://tarostarot.com/synastry-chart) - Relationship astrology examining planetary aspects between two charts.
@@ -103,6 +104,7 @@ Collections dedicated to specific spiritual topics.
 ### Comprehensive Tools
 - [Soulmates Drawings Calculator](https://soulmatesdrawings.com/blogs/news/twin-flame-calculator) - Birth date + zodiac compatibility analysis.
 - [Taro's Tarot Soulmate Name Calculator](https://tarostarot.com/soulmate-name-calculator) - Name-based love compatibility.
+- [Twin Flame Connect](https://twinflameconnect.com/) - Twin flame guides, signs, stages, quizzes and diagnostic tools grounded in both spiritual tradition and relationship research.
 
 ---
 
