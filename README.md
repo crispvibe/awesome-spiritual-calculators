@@ -71,6 +71,7 @@ Collections dedicated to specific spiritual topics.
 - [Taro's Tarot Numerology Compatibility](https://tarostarot.com/numerology-compatibility) - Compare life path numbers between partners.
 - [Numerology Calculator by suspha](https://suspha.github.io/numerology/) - Simple open-source web calculator.
 - [Swarn Siddhi Lo Shu Grid Calculator](https://swarnsiddhi.com/lo-shu-grid-calculator) - Free, no-login birth-date grid with repeated and missing digits, Mulank and Bhagyank, and visible arithmetic. Interpretations are for reflection; optional paid reports are separate.
+- [Gematria Calculator](https://gematriacalculator.pro/) - Free English, Hebrew, Jewish, simple, and reverse gematria calculator with letter-by-letter breakdowns and matching-value lookup.
 
 ---
 
@@ -92,6 +93,8 @@ Collections dedicated to specific spiritual topics.
 
 ### Chinese Astrology (BaZi / Four Pillars)
 - [YinYangCode](https://yinyangcode.com/) - Free BaZi birth chart from date, time and place (true solar time): four pillars, Day Master and five-element balance, in English. No signup.
+- [YUVYN](https://yuvyn.com/bazi-calculator) - Free English Four Pillars chart calculator with Day Master labels. Known birth time required; optional personal AI interpretation is paid.
+- [Bazi Diff](https://bazi-diff.pages.dev/) - Free BaZi Four Pillars chart and Day Master guide, with a worked example and support for uncertain birth times.
 
 ### Specialized Tools
 - [Destiny Matrix Calculator](https://github.com/Alesia-15/DestinyMatrix) - Open-source destiny matrix calculators.
