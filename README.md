@@ -82,6 +82,7 @@ Collections dedicated to specific spiritual topics.
 - [Cafe Astrology](https://cafeastrology.com/) - Free birth charts with extensive interpretations.
 - [Co-Star](https://costarastrology.com/) - Modern astrology app with daily horoscopes and AI-powered insights.
 - [The Anxious Mystic](https://theanxiousmystic.com/) - Free transparent astrology calculators with Whole Sign and Placidus houses, exact astronomical degrees and plain-English chart reads; no login.
+- [Asteria Birth Chart](https://askasteria.com/birth-chart/) - Free browser-side natal chart calculator with houses and planetary aspects in six languages, no signup required.
 
 ### Compatibility & Synastry
 - [Taro's Tarot Synastry Chart](https://tarostarot.com/synastry-chart) - Relationship astrology examining planetary aspects between two charts.
