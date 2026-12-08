@@ -40,6 +40,7 @@ Collections dedicated to specific spiritual topics.
 
 ### AI-Powered Tarot
 - [Taro's Tarot](https://tarostarot.com/) - AI-powered tarot readings with 22+ spreads, personalized interpretations, dream analysis, and tarot journaling. Free and premium options.
+- [Yes or No Oracle Cards (iOS)](https://apps.apple.com/us/app/yes-or-no-oracle-cards/id6758325551) - Free iPhone app for quick single-card yes-or-no oracle draws with card meanings.
 - [Tarotap](https://tarotap.com/) - Modern AI tarot with clean interface. No signup required.
 - [Labyrinthos](https://labyrinthos.co/) - Interactive readings with beautiful digital decks and comprehensive learning resources.
 
